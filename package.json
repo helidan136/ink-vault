@@ -1,0 +1,48 @@
+{
+  "name": "@local/ink-vault",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "InkVault — a local Markdown knowledge base for DeepSeek Harness with multi-vault wikilinks, a rotatable 3D universe graph, JSON Canvas whiteboards, global search and enhanced Markdown preview.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "markdown",
+    "knowledge-base",
+    "wikilinks",
+    "json-canvas",
+    "graph-visualization"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}
