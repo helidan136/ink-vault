@@ -2,6 +2,12 @@
   "name": "@local/ink-vault",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/helidan136/ink-vault.git"
+  },
+  "homepage": "https://github.com/helidan136/ink-vault#readme",
   "type": "module",
   "description": "InkVault — a local Markdown knowledge base for DeepSeek Harness with multi-vault wikilinks, a rotatable 3D universe graph, JSON Canvas whiteboards, global search and enhanced Markdown preview.",
   "keywords": [
@@ -29,7 +35,11 @@
     "cordis.patch.yml",
     "locale/*.json",
     "README.md",
-    "icon.svg"
+    "README.en.md",
+    "LICENSE",
+    "icon.svg",
+    "icon-180.png",
+    "preview.png"
   ],
   "dsh": {
     "bundle": {
